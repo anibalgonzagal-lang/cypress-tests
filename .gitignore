@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# OS
+.DS_Store
+Thumbs.db
